@@ -79,16 +79,8 @@ export default function PatternGame() {
       aria-labelledby="playground-title"
     >
       <div className="playground-copy">
-        <div className="eyebrow">04 / A LITTLE CURIOSITY</div>
-        <h2 id="playground-title">
-          Good engineering.
-          <br />
-          <span className="muted">A playful side.</span>
-        </h2>
-        <p>
-          A small interactive experiment in recognizing patterns and connecting
-          the dots. Take a moment to test your memory.
-        </p>
+        <div className="eyebrow">04 / Playground</div>
+        <h2 id="playground-title">Up for a <em>quick game?</em></h2>
         <div className="game-instructions">
           <span className="game-label">HOW TO PLAY</span>
           <p>
@@ -104,7 +96,6 @@ export default function PatternGame() {
       <div className={`game-panel${complete ? " game-complete" : ""}`}>
         <div className="game-top">
           <div>
-            <span className="game-label">THE PATTERN LAB</span>
             <h3>
               Pattern match<span>.</span>
             </h3>
@@ -163,7 +154,6 @@ export default function PatternGame() {
             {!started ? "Start game" : complete ? "Play again" : "Restart game"}
             <span aria-hidden="true">↗</span>
           </button>
-          <span>Made to be explored.</span>
         </div>
       </div>
     </section>

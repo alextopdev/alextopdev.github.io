@@ -27,24 +27,18 @@ const work = [
     title: "AI workflow automation",
     text: "I connected AI workflows to application services through APIs. I analyzed the results and adjusted prompts to make the output more reliable.",
     tags: ["Prompt engineering", "Data analysis", "APIs"],
-    className: "intelligence",
-    art: ["INPUT", "PROMPT", "RESULT"],
   },
   {
     kind: "OUTRANKING.IO",
-    title: "Backend services for a web product",
+    title: "Backend services",
     text: "I built and maintained APIs that supplied data to product features, working across backend services and application integrations.",
     tags: ["Backend services", "API design", "Performance"],
-    className: "product",
-    art: ["FEATURE", "API", "DATA"],
   },
   {
     kind: "FREELANCER.COM",
-    title: "Custom software for clients",
+    title: "Client projects",
     text: "I build full stack applications and automate recurring tasks for clients across industries. I choose tools based on how the software needs to perform and who will maintain it.",
     tags: ["Web applications", "Integration", "Automation"],
-    className: "systems",
-    art: ["REQUEST", "SERVICE", "ACTION"],
   },
 ];
 
@@ -83,122 +77,29 @@ export default function Home() {
       <main id="main">
         <section className="hero wrap" aria-labelledby="hero-title">
           <div className="hero-copy">
-            <div className="eyebrow">
-              <span className="status-dot" /> AI ENGINEER & SENIOR SOFTWARE ENGINEER
-            </div>
-            <p className="hero-name">Alexandru Sirbescu</p>
-            <h1 id="hero-title">
-              AI automation.
-              <br />
-              Backend services.
-              <br />
-              <span>Web applications.</span>
-            </h1>
+            <div className="eyebrow">AI engineer &amp; senior software engineer</div>
+            <h1 id="hero-title">Hi, I’m <em>Alex.</em></h1>
             <p className="hero-description">
-              I build software for teams in Europe and the United States, from APIs that connect their tools to AI workflows that automate repetitive tasks.
+              I build web apps, connect APIs and automate repetitive work for teams across Europe and the US.
             </p>
             <div className="hero-actions">
-              <a className="button primary" href="#contact">
-                Discuss your project <Arrow />
+              <a className="button" href="#work">See my work ↓</a>
+              <a className="text-link" href="/Alexandru_Sirbescu_Resume.pdf" target="_blank" rel="noreferrer">
+                View résumé <Arrow />
               </a>
-              <a className="text-link" href="#work">
-                Explore my work <Arrow />
-              </a>
-            </div>
-            <div className="hero-proof">
-              <span>Freelancing since 2019</span>
-              <span>AI · Web · Cloud</span>
-            </div>
-            <div className="resume-link">
-              <a
-                className="text-link"
-                href="/Alexandru_Sirbescu_Resume.pdf"
-                target="_blank"
-                rel="noreferrer"
-              >
-                View resume <span aria-hidden="true">↓</span>
-              </a>
-            </div>
-            <div className="location">
-              <span aria-hidden="true">◎</span> Lugoj, Timiș, Romania
             </div>
           </div>
-          <div
-            className="hero-visual"
-            aria-label="Abstract illustration of connected intelligence"
-          >
-            <div className="visual-top">
-              <span>CONNECTED INTELLIGENCE</span>
-              <span>01 / 03</span>
-            </div>
-            <div className="orb">
-              <div className="orbit orbit-one" />
-              <div className="orbit orbit-two" />
-              <div className="orbit orbit-three" />
-              <div className="orb-core">
-                a<span>.</span>
-              </div>
-              <i className="node node-one" />
-              <i className="node node-two" />
-              <i className="node node-three" />
-            </div>
-            <span className="floating-label label-ai">AI / ML</span>
-            <span className="floating-label label-code">
-              &lt;/&gt; ENGINEERING
-            </span>
-            <div className="visual-bottom">
-              <span className="status-dot" />
-              <span>IDEA → INTELLIGENCE → IMPACT</span>
-              <span className="cross">+</span>
-            </div>
-          </div>
+          <figure>
+            <img src="/valley.svg" width="480" height="420" alt="An illustrated riverside town among green hills at sunset" />
+            <figcaption>Based in Lugoj, Romania</figcaption>
+          </figure>
         </section>
-        <div className="stack-strip">
-          <div className="wrap stack-inner">
-            <span className="stack-label">MY EVERYDAY TOOLKIT</span>
-            <span>Python</span>
-            <span>TypeScript</span>
-            <span>React</span>
-            <span>Next.js</span>
-            <span>FastAPI</span>
-            <span>AWS</span>
-          </div>
-        </div>
         <section id="work" className="section wrap">
-          <div className="section-heading">
-            <div>
-              <div className="eyebrow">01 / SELECTED WORK</div>
-              <h2>What I build</h2>
-            </div>
-            <p>
-              Selected work from my engineering roles and freelance projects.
-            </p>
-          </div>
+          <div className="eyebrow">01 / Work</div>
+          <h2>Selected work</h2>
           <div className="work-grid">
-            {work.map((item, i) => (
-              <article className="work-card" key={item.kind}>
-                <div
-                  className={`project-art ${item.className}`}
-                  aria-hidden="true"
-                >
-                  <span className="art-index">0{i + 1}</span>
-                  <div className="diagram">
-                    {item.art.map((label, j) => (
-                      <div className="diagram-step" key={label}>
-                        <span className="diagram-icon">
-                          {i === 0
-                            ? ["≡", "✳", "{ }"][j]
-                            : i === 1
-                              ? ["▦", "⌘", "▤"][j]
-                              : ["⋮", "◈", "↗"][j]}
-                        </span>
-                        <span>{label}</span>
-                        {j < 2 && <i>→</i>}
-                      </div>
-                    ))}
-                  </div>
-                  <div className="art-line" />
-                </div>
+            {work.map((item) => (
+              <article key={item.kind}>
                 <div className="work-content">
                   <div className="eyebrow">{item.kind}</div>
                   <h3>{item.title}</h3>
@@ -217,11 +118,11 @@ export default function Home() {
           <div className="wrap">
             <div className="about-intro">
               <div>
-                <div className="eyebrow">02 / ABOUT ME</div>
+                <div className="eyebrow">02 / Profile</div>
                 <h2>
-                  Full stack engineering
+                  A little more
                   <br />
-                  <span className="muted">from Lugoj, Romania.</span>
+                  <span className="muted">about me.</span>
                 </h2>
               </div>
               <div className="about-copy">
@@ -282,14 +183,9 @@ export default function Home() {
               <span className="status-dot" /> LET’S CONNECT
             </div>
             <h2>
-              Have something
-              <br />
-              in mind? <span>Let’s build it.</span>
+              What are you <em>working on?</em>
             </h2>
-            <p>
-              Tell me what you’re building, the challenge you’re facing, and
-              where you want to go. Let’s find a practical path forward.
-            </p>
+            <p>Send me a note about your project or a problem you’re trying to solve.</p>
             <a className="contact-email" href="mailto:alexsirbescu424@outlook.com">
               alexsirbescu424@outlook.com <Arrow />
             </a>
